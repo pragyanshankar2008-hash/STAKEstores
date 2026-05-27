@@ -1,1 +1,1 @@
-# STAKEstores
+# STAKE-STORE
